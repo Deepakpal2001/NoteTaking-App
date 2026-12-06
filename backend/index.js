@@ -24,7 +24,7 @@ connectDB();
 
 // Routing Middleware
 app.use(express.json());
-app.use(cors())
+app.use(cors({ origin: "https://notetaking-app-1.onrender.com" }));
 app.use("/api/v1/noteapp", noteRoutes);
 
 app.listen(port, () => {
