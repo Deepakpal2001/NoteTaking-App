@@ -10,12 +10,17 @@ dotenv.config();
 const port = process.env.PORT || 4002;
 
 // Database Connection Code
-try {
-    mongoose.connect(process.env.MONGO_URL);
-    console.log("connected to MongoDB");
-} catch (error) {
-    console.log("Error connecting to MongoDB", error);
-}
+const connectDB = async () => {
+    try {
+        await mongoose.connect(process.env.MONGO_URL);
+        console.log("connected to MongoDB");
+    } catch (error) {
+        console.log("Error connecting to MongoDB", error);
+        process.exit(1);
+    }
+};
+
+connectDB();
 
 // Routing Middleware
 app.use(express.json());
