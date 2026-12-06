@@ -24,6 +24,6 @@ Link: https://notetaking-app-1.onrender.com/
 - Tailwind CSS
 
 
-## 👤 Author
+## 👤 Developer
 
 Deepak Pal
