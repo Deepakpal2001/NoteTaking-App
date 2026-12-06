@@ -14,11 +14,11 @@ Persistent storage in a database
 
 
 🛠️ Tech Stack
-Layer	Technology
-Frontend-	React
-Backend-	Node.js, Express
-Database-	MongoDB 
-Hosting-	Render
+1 Layer	Technology
+2 Frontend-	React
+3 Backend-	Node.js, Express
+4 Database-	MongoDB 
+5 Hosting-	Render
 
 
 📁 Project Structure
