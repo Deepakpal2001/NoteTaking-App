@@ -5,18 +5,21 @@ A simple full-stack note-taking application where users can create, view, edit, 
 ## Live Demo
 https://notetaking-app-1.onrender.com/
 
+
 ✨ Features
 Create, read, update, and delete notes (CRUD)
 Clean and responsive user interface
 REST API backend
 Persistent storage in a database
 
+
 🛠️ Tech Stack
-.Layer	Technology
-.Frontend-	React
-.Backend-	Node.js, Express
-.Database-	MongoDB 
-.Hosting-	Render
+Layer	Technology
+Frontend-	React
+Backend-	Node.js, Express
+Database-	MongoDB 
+Hosting-	Render
+
 
 📁 Project Structure
 NoteTaking-App/
@@ -24,9 +27,11 @@ NoteTaking-App/
 ├── frontend/   
 └── README.md
 
+
 🤝 Contributing
 
 Contributions are welcome! Fork the repo, create a branch, and open a pull request.
+
 
 👤 Author
 
