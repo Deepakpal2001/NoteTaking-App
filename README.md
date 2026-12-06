@@ -12,11 +12,11 @@ REST API backend
 Persistent storage in a database
 
 🛠️ Tech Stack
-Layer	Technology
-Frontend-	React
-Backend-	Node.js, Express
-Database-	MongoDB 
-Hosting-	Render
+.Layer	Technology
+.Frontend-	React
+.Backend-	Node.js, Express
+.Database-	MongoDB 
+.Hosting-	Render
 
 📁 Project Structure
 NoteTaking-App/
