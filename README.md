@@ -2,7 +2,7 @@
 
 A simple full-stack note-taking application where users can create, view, edit, and delete notes.
 
-## Live Demo
+## 🌐 Live Demo
 Link: https://notetaking-app-1.onrender.com/
 
 
@@ -15,7 +15,7 @@ Link: https://notetaking-app-1.onrender.com/
 - Responsive Design
 
 
-## 💻 Tech Stack
+## 🛠️ Technologies Used
 
 - React.js
 - Node.js
